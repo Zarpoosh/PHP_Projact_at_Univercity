@@ -1,0 +1,65 @@
+================================================================
+  Site comparison report (identical cURL request: GET)
+  Date: 2026-10-22 08:17:52
+================================================================
+
+[1] https://google.com
+    Status        : 200 (redirects: 1)
+    Final URL     : https://www.google.com/
+    IP / HTTP     : 216.239.38.120 / HTTP 2
+    Connect time  : 387 ms
+    First byte    : 1035 ms
+    Total time    : 1259 ms
+    Body size     : 84.2 KB (86230 bytes)
+    Content-Type  : text/html; charset=ISO-8859-1
+    Server        : gws
+    Header count  : 14
+
+[2] https://github.com
+    Status        : 200 (redirects: 0)
+    Final URL     : https://github.com/
+    IP / HTTP     : 140.82.121.4 / HTTP 2
+    Connect time  : 664 ms
+    First byte    : 1022 ms
+    Total time    : 1368 ms
+    Body size     : 566.4 KB (579972 bytes)
+    Content-Type  : text/html; charset=utf-8
+    Server        : github.com
+    Header count  : 18
+
+[3] https://linkedin.com
+    Status        : 403 (redirects: 0)
+    Final URL     : https://linkedin.com/
+    IP / HTTP     : 130.211.32.14 / HTTP 2
+    Connect time  : 323 ms
+    First byte    : 661 ms
+    Total time    : 661 ms
+    Body size     : 0.3 KB (295 bytes)
+    Content-Type  : text/html; charset=UTF-8
+    Server        : -
+    Header count  : 6
+
+================================================================
+  Comparison table
+================================================================
+Site                   Status  Time(ms)   TTFB(ms)   Size      
+----------------------------------------------------------------
+google.com             200     1259       1035       84.2 KB   
+github.com             200     1368       1022       566.4 KB  
+linkedin.com           403     661        661        0.3 KB
+
+================================================================
+  Summary
+================================================================
+Successful requests : 3 / 3
+Fastest             : linkedin.com (661 ms)
+Slowest             : github.com (1368 ms)
+Smallest response   : linkedin.com (0.3 KB)
+Largest response    : github.com (566.4 KB)
+Average time        : 1096 ms
+Average size        : 217.0 KB
+
+Speed ranking:
+  1. linkedin.com         661 ms
+  2. google.com           1259 ms
+  3. github.com           1368 ms

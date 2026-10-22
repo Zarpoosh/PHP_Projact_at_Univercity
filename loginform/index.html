@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ورود</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <main class="card">
+        <div class="logo">🔐</div>
+        <h1>خوش آمدید</h1>
+        <p class="subtitle">برای ادامه وارد حساب خود شوید</p>
+
+        <form id="loginForm" novalidate>
+            <div class="field">
+                <label for="username">نام کاربری</label>
+                <input type="text" id="username" name="username" placeholder="admin" autocomplete="username" required>
+            </div>
+
+            <div class="field">
+                <label for="password">رمز عبور</label>
+                <div class="password-wrap">
+                    <input type="password" id="password" name="password" placeholder="••••••" autocomplete="current-password" required>
+                    <button type="button" id="togglePass" class="toggle" aria-label="نمایش رمز">👁</button>
+                </div>
+            </div>
+
+            <p id="message" class="message" role="alert"></p>
+
+            <button type="submit" id="submitBtn" class="btn">ورود</button>
+        </form>
+
+        <p class="hint">پیش‌فرض: <code>admin</code> / <code>123456</code></p>
+    </main>
+
+    <script src="assets/js/login.js"></script>
+</body>
+</html>
