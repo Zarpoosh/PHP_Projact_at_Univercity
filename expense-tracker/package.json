@@ -1,0 +1,13 @@
+{
+  "name": "expense-tracker-frontend",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./public/assets/css/app.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./public/assets/css/app.css --watch",
+    "copy:chart": "cp node_modules/chart.js/dist/chart.umd.js public/assets/js/chart.umd.js"
+  },
+  "devDependencies": {
+    "chart.js": "4.4.7",
+    "tailwindcss": "3.4.17"
+  }
+}

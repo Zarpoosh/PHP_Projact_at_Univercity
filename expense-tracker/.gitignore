@@ -1,0 +1,4 @@
+/node_modules
+/storage/*.sqlite
+/storage/sessions/sess_*
+/storage/logs/*.log

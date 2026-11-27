@@ -1,0 +1,5 @@
+# اگر document root روی پوشهٔ اصلی پروژه است (مثلاً XAMPP)، فقط public در دسترس باشد
+Options -Indexes
+RewriteEngine On
+RewriteRule ^$ public/ [R=302,L]
+RewriteRule ^(?!public/) - [F,L]
